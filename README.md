@@ -1,3 +1,5 @@
+[English version / 英文版](README.en.md)
+
 # 📺 極光桌面｜繁體中文電視桌面
 
 把 Android TV／Google TV 換成簡潔、有玻璃質感的 Apple TV 風格桌面。
